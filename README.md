@@ -23,9 +23,3 @@
    ```bash
    flutter build appbundle --release
    ```
-
-## GitHub ద్వారా ఆటోమేటిక్‌గా APK బిల్డ్ చేయడం (GitHub Actions)
-1. GitHub లో ఒక కొత్త Repository (ఉదా: `st-johns-church-app`) క్రియేట్ చేయండి.
-2. ఈ ZIP లోని అన్ని ఫైల్స్‌ను (`.github` ఫోల్డర్‌తో సహా) ఆ Repository లో అప్‌లోడ్ (Push) చేయండి.
-3. GitHub లో **Actions** ట్యాబ్ ఓపెన్ చేసి **Build Android APK** వర్క్‌ఫ్లో రన్ అవ్వనివ్వండి (సుమారు 3–5 నిమిషాలు పడుతుంది).
-4. పూర్తయిన తర్వాత కింద **Artifacts** విభాగంలో `st-johns-church-renigunta-apk` పై క్లిక్ చేసి మీ `.apk` ఫైల్‌ను డౌన్‌లోడ్ చేసుకోండి.
